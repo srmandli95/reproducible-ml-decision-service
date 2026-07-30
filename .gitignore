@@ -5,6 +5,7 @@ __pycache__/
 *.py[cod]
 .env
 .DS_Store
+*.egg-info/
 
 data/raw/
 data/processed/
