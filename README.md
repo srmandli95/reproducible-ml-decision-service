@@ -1,2 +1,13 @@
-# reproducible-ml-decision-service
-A reproducible tabular machine-learning service with calibration, explainability, experiment tracking, and a FastAPI prediction API.
+# Reproducible ML Decision Service
+
+## Problem
+
+## Dataset
+
+## Architecture
+
+## Metrics
+
+## Local development
+
+## Safety and limitations
